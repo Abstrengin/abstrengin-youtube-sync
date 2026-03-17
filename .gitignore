@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Local config
+*.log
+*.sql
+*.bak
+
+# Google Drive sync
+_gsdata_/
+
+# Node (if ever added)
+node_modules/
+package-lock.json
+
+# Composer (if ever added)
+vendor/
+composer.lock
